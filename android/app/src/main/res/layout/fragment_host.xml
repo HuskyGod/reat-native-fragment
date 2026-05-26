@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HostFragment 布局: 原生标题 + ReactFragment 容器 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tv_header"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="#1976D2"
+        android:gravity="center"
+        android:text="Native Fragment Wrapper"
+        android:textColor="@android:color/white"
+        android:textSize="13sp" />
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/rn_fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
